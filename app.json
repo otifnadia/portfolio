@@ -1,0 +1,33 @@
+{
+  "name": "Malik Nadia Nazar Portfolio",
+  "description": "Professional portfolio website for Malik Nadia Nazar - Web Developer",
+  "keywords": ["laravel", "php", "portfolio", "web-developer"],
+  "website": "https://github.com/yourusername/portfolio-laravel",
+  "repository": "https://github.com/yourusername/portfolio-laravel",
+  "logo": "https://raw.githubusercontent.com/yourusername/portfolio-laravel/main/public/images/hijab-lady.jpg",
+  "success_url": "/",
+  "scripts": {
+    "postdeploy": "php artisan key:generate && php artisan config:cache && php artisan route:cache && php artisan view:cache"
+  },
+  "env": {
+    "APP_ENV": {
+      "description": "Application environment",
+      "value": "production"
+    },
+    "APP_DEBUG": {
+      "description": "Application debug mode",
+      "value": "false"
+    },
+    "APP_KEY": {
+      "description": "Application encryption key",
+      "generator": "key"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "free"
+    }
+  },
+  "addons": []
+}
