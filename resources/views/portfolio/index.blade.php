@@ -363,8 +363,6 @@
                                 </div>
                                 <div class="skill-name">Laravel</div>
                             </div>
-
-
                             <div class="skill-item">
                                 <div class="skill-logo nodejs-logo">
                                     <i class="fab fa-node-js"></i>
@@ -377,7 +375,6 @@
                                 </div>
                                 <div class="skill-name">Bootstrap</div>
                             </div>
-
                             <div class="skill-item">
                                 <div class="skill-logo tailwind-logo">
                                     <i class="fas fa-wind"></i>
